@@ -1,3 +1,5 @@
+import "./globals.css";
+
 export const metadata = {
   title: "YouTube AutoMachine",
   description: "Upload, generate metadata and publish to YouTube",
@@ -11,7 +13,6 @@ export default function RootLayout({ children }) {
         <link rel="icon" href="/favicon.ico" />
       </head>
       <body>
-        <link rel="stylesheet" href="/globals.css" />
         <div className="container">
           <header className="header">
             <div className="brand">AutoMachine for YouTube</div>
